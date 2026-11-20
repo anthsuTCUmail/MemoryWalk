@@ -1,0 +1,194 @@
+[
+  {
+    "station": "01",
+    "role": "男學生",
+    "source": "校史導覽/1.導覽與創校歷史/男大學生-你好，歡迎來 (1).mp3",
+    "destination": "assets/audio/official/01-young-man.mp3",
+    "durationSeconds": 95.8,
+    "sha256": "b73d2e0a555797cb530280f1c90bd1d8f4524eef4eda96f6049b3c4f718f13f8"
+  },
+  {
+    "station": "01",
+    "role": "女學生",
+    "source": "校史導覽/1.導覽與創校歷史/女學生.mp3",
+    "destination": "assets/audio/official/01-young-woman.mp3",
+    "durationSeconds": 101.09,
+    "sha256": "63e9dd4c8db83087da8c00832246d2876cacb36310d75a54fc94a7791fde55ce"
+  },
+  {
+    "station": "01",
+    "role": "男老師",
+    "source": "校史導覽/1.導覽與創校歷史/男老師-你好，歡迎來.mp3",
+    "destination": "assets/audio/official/01-senior-man.mp3",
+    "durationSeconds": 110.92,
+    "sha256": "5250bd67bcb49d25196089fe5c84064a64af71bda2d7731e155fe6944274d084"
+  },
+  {
+    "station": "01",
+    "role": "女老師",
+    "source": "校史導覽/1.導覽與創校歷史/女老師-你好，歡迎來.mp3",
+    "destination": "assets/audio/official/01-senior-woman.mp3",
+    "durationSeconds": 115.63,
+    "sha256": "99af49c04a2ec82703634eecef99ace9e31589f008365818911098571b735eb0"
+  },
+  {
+    "station": "02",
+    "role": "男學生",
+    "source": "校史導覽/2.無語良師/男同學-現在你看到的.mp3",
+    "destination": "assets/audio/official/02-young-man.mp3",
+    "durationSeconds": 120.92,
+    "sha256": "57eb87d40d7818bf3e7f73c758d67acf60e15453628214ef48351ac3ceb61a42"
+  },
+  {
+    "station": "02",
+    "role": "女學生",
+    "source": "校史導覽/2.無語良師/女學生-現在你看到的.mp3",
+    "destination": "assets/audio/official/02-young-woman.mp3",
+    "durationSeconds": 107.14,
+    "sha256": "2b8376de8b0cc30f067d33cfcb432593b534df28d222cd9a5be4c669064ead1a"
+  },
+  {
+    "station": "02",
+    "role": "男老師",
+    "source": "校史導覽/2.無語良師/男老師-現在你看到的.mp3",
+    "destination": "assets/audio/official/02-senior-man.mp3",
+    "durationSeconds": 114.91,
+    "sha256": "abfa3c624b74c67dd67d50a5c7054d662b287eb970395adfeceb2531b283a955"
+  },
+  {
+    "station": "02",
+    "role": "女老師",
+    "source": "校史導覽/2.無語良師/女老師_姿穎_預設-現在你看到的.mp3",
+    "destination": "assets/audio/official/02-senior-woman.mp3",
+    "durationSeconds": 120.24,
+    "sha256": "29bc2557e3f81ce4c9a370a40457e04cd1c23fdd820c285862bd1823e64ad4f5"
+  },
+  {
+    "station": "03",
+    "role": "男學生",
+    "source": "校史導覽/3.慈誠懿德會/男同學-你對慈濟的印.mp3",
+    "destination": "assets/audio/official/03-young-man.mp3",
+    "durationSeconds": 86.26,
+    "sha256": "f552d8ce9172d601a2629532e7969965fd0474053ccd84b56182f12cca591d1b"
+  },
+  {
+    "station": "03",
+    "role": "女學生",
+    "source": "校史導覽/3.慈誠懿德會/女同學_詩宜_預設-你對慈濟的印.mp3",
+    "destination": "assets/audio/official/03-young-woman.mp3",
+    "durationSeconds": 85.43,
+    "sha256": "fa7249e66af76ec1e95018d44476d230ff04b74fe31124990b3b509ce0bdeff5"
+  },
+  {
+    "station": "03",
+    "role": "男老師",
+    "source": "校史導覽/3.慈誠懿德會/男老師_預設-你對慈濟的印.mp3",
+    "destination": "assets/audio/official/03-senior-man.mp3",
+    "durationSeconds": 88.74,
+    "sha256": "f21cad4e393b23a340e8207580d5aecaa2a0e361895983feb6f91c794337c686"
+  },
+  {
+    "station": "03",
+    "role": "女老師",
+    "source": "校史導覽/3.慈誠懿德會/女老師_雅琪_聊天-你對慈濟的印.mp3",
+    "destination": "assets/audio/official/03-senior-woman.mp3",
+    "durationSeconds": 86.08,
+    "sha256": "551381781242ad27fdfa9d0278e08ff536befb5e179bf62341d820eade6f6670"
+  },
+  {
+    "station": "04",
+    "role": "男學生",
+    "source": "校史導覽/4.服務教育/Neo_俊傑_預設-從創校之初，.mp3",
+    "destination": "assets/audio/official/04-young-man.mp3",
+    "durationSeconds": 49.79,
+    "sha256": "99385172474c3e09af290e3723a79da65bc224340dd78cad196e7f5c962eb4c1"
+  },
+  {
+    "station": "04",
+    "role": "女學生",
+    "source": "校史導覽/4.服務教育/女同學2026-11-10_從創校之初.mp3",
+    "destination": "assets/audio/official/04-young-woman.mp3",
+    "durationSeconds": 62.21,
+    "sha256": "b95b1af93f39883e9fc53baeb080752050d12486484d5ac47d7a27e91c38286d"
+  },
+  {
+    "station": "04",
+    "role": "男老師",
+    "source": "校史導覽/4.服務教育/男老師汪一誠_預設-從創校之初，.mp3",
+    "destination": "assets/audio/official/04-senior-man.mp3",
+    "durationSeconds": 49.82,
+    "sha256": "1bbe5586306a1a842cd16ec0af8365b321e67c1f6d456afca5bffc22c95e8111"
+  },
+  {
+    "station": "04",
+    "role": "女老師",
+    "source": "校史導覽/4.服務教育/女老師_碧玲_預設-從創校之初，.mp3",
+    "destination": "assets/audio/official/04-senior-woman.mp3",
+    "durationSeconds": 53.42,
+    "sha256": "6b90d42db3ad3f6ed7482d692591868249e43632fbc67d99798e35a62c2e3b5c"
+  },
+  {
+    "station": "05",
+    "role": "男學生",
+    "source": "校史導覽/5校歌校徽/2026-1.mp3",
+    "destination": "assets/audio/official/05-shared.mp3",
+    "durationSeconds": 282.62,
+    "sha256": "2c31c02ef3181409597d5cfd295bf9554d772432cd86d05b991913842a51e054"
+  },
+  {
+    "station": "05",
+    "role": "女學生",
+    "source": "校史導覽/5校歌校徽/2026-1.mp3",
+    "destination": "assets/audio/official/05-shared.mp3",
+    "durationSeconds": 282.62,
+    "sha256": "2c31c02ef3181409597d5cfd295bf9554d772432cd86d05b991913842a51e054"
+  },
+  {
+    "station": "05",
+    "role": "男老師",
+    "source": "校史導覽/5校歌校徽/2026-1.mp3",
+    "destination": "assets/audio/official/05-shared.mp3",
+    "durationSeconds": 282.62,
+    "sha256": "2c31c02ef3181409597d5cfd295bf9554d772432cd86d05b991913842a51e054"
+  },
+  {
+    "station": "05",
+    "role": "女老師",
+    "source": "校史導覽/5校歌校徽/2026-1.mp3",
+    "destination": "assets/audio/official/05-shared.mp3",
+    "durationSeconds": 282.62,
+    "sha256": "2c31c02ef3181409597d5cfd295bf9554d772432cd86d05b991913842a51e054"
+  },
+  {
+    "station": "06",
+    "role": "男學生",
+    "source": "校史導覽/6.人文與日誌/男同學俊傑_預設-證嚴上人開示.mp3",
+    "destination": "assets/audio/official/06-young-man.mp3",
+    "durationSeconds": 48.67,
+    "sha256": "437a1807ef5e9bf39146437419c5f2ae3886fbe446ff9598dbc98f36c33394df"
+  },
+  {
+    "station": "06",
+    "role": "女學生",
+    "source": "校史導覽/6.人文與日誌/女同學_詠芯_預設-證嚴上人開示.mp3",
+    "destination": "assets/audio/official/06-young-woman.mp3",
+    "durationSeconds": 51.3,
+    "sha256": "2c14dc95438eccac8648a3bfd40e87e80ec8d7b2f17ed821047d3b9d1a548459"
+  },
+  {
+    "station": "06",
+    "role": "男老師",
+    "source": "校史導覽/6.人文與日誌/男老師政德_預設-證嚴上人開示.mp3",
+    "destination": "assets/audio/official/06-senior-man.mp3",
+    "durationSeconds": 50.29,
+    "sha256": "a0aface8d7fd49243fd4218d201632b36323a92c27017199f2e9f965c1bda592"
+  },
+  {
+    "station": "06",
+    "role": "女老師",
+    "source": "校史導覽/6.人文與日誌/女老師_悅青_預設-證嚴上人開示.mp3",
+    "destination": "assets/audio/official/06-senior-woman.mp3",
+    "durationSeconds": 51.77,
+    "sha256": "1b60f8a361b4a040c7c23a0c5deb305ef457f7e484033eeef0e15ca46ac179a0"
+  }
+]

@@ -1,48 +1,31 @@
-# 校史時光導覽
+# 校史時光導覽 · 正式內容版
 
-手機版自主導覽試用專案。純 HTML、CSS 與 JavaScript，無需建置或伺服器，支援 GitHub Pages 專案子目錄。
+6 個導覽點 × 男學生、女學生、男老師、女老師，共 24 種播放選擇。校歌校徽四種角色共用一份錄音，實際使用 21 份 MP3。
 
-## 本機預覽
+## 本機預覽與檢查
 
-在此資料夾執行 `npm start`，開啟 http://localhost:4173 。請勿直接雙擊 HTML（模組載入需要 HTTP）。手機相機請於部署後的 HTTPS 網址測試。
+執行 `npm start`，開啟 http://localhost:4173 。執行 `npm test` 檢查六站路由、角色音檔映射、音檔雜湊及七張 QR code 的解碼。
 
-## 部署到 GitHub Pages
+## 發布到 GitHub Pages
 
-1. 在 GitHub 建立儲存庫，上傳本資料夾全部網站檔案，包含 `assets/` 和 `vendor/`。
-2. 前往儲存庫 Settings → Pages。
-3. Build and deployment 選 Deploy from a branch，選擇 main 與 / (root)，按 Save。
-4. 等待 GitHub 顯示實際網址，例如 `https://你的帳號.github.io/儲存庫名稱/`。
-5. 開啟該網站，點頁尾「展區 QR code」，核對網址後產生四張 QR code，可列印或另存 PDF。
-6. 用 iPhone Safari 與 Android Chrome 實際測試後再張貼。QR code 一旦列印，請保持網址與展區編號不變。
+將本專案內容上傳到原儲存庫最外層，尤其包含更新後的 data.js、app.js、index.html、qr.html，以及整個 assets/audio/official/。保留 vendor 與其他網站檔案。Settings → Pages 選 main 與 / (root)。不需要上傳外層的原始「校史導覽」資料夾、ZIP 或更新前備份。
 
-官方設定說明：https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+保留原 GitHub Pages 網址。01 至 03 的網址格式不變，但內容已改為正式第一至三站；舊的示範站 QR code 若已張貼，請核對站名位置。新增 04 至 06。網站頁尾「展區 QR code」可產生入口與六站共七張代碼，核對正式網址後列印。
 
-## 展區內容與聲音
+## 音檔維護
 
-- 修改 `data.js` 的 stations：展區標題、副標與文字。既有 id 請保留。
-- `roles`：四位角色的名稱、說明與色彩。
-- `assets/audio/01-young-man.mp3` 等共 12 份為實際 MP3 示範檔。以同檔名替換即可更新錄音。
-- 示範音檔由 macOS 的 Eddy、Flo、Grandpa、Grandma 台灣中文合成聲音產生，不代表真人配音品質；年齡／性別風格需正式錄音驗收。
-- macOS 已安裝相關聲音與 ffmpeg 時，可執行 `node scripts/generate-audio.mjs` 重新產生。
-- 角色插畫為專案內的 SVG，不依賴外部圖片與字型。
+正式錄音位於 assets/audio/official/，原始檔未變更、未重新壓縮。audio-manifest.json 記錄每站角色的原始檔名、網站檔名、長度與 SHA-256。data.js 的 audio 欄位是實際播放對應表；第五站四種角色均指向 05-shared.mp3。服務教育 Neo／俊傑對應男學生。
 
-## 操作行為
+原 assets/audio/ 下的 12 份示範 MP3 保留但不再使用，可不必重新上傳。舊示範合成腳本已停用，避免覆寫正式錄音。
 
-入口選角 → 掃描或手動選站 → 播放。直接開啟 `#station=01` 等展區網址時，首次先選角，有記錄則直接進入該站。暫停保留進度、停止回到開頭；離開播放頁停止聲音，離開掃描頁關閉相機。更換角色後從該站開頭播放。
+目前未提供正式逐字稿，因此不顯示「閱讀導覽文字」。日後可在 data.js 各展區加入 text 欄位，提供核對完成的文字。未提供校名／校徽，暫保留「校史時光導覽」名稱與現有插畫。
 
-波形讀取實際音訊分析資料，暫停時靜止；開啟減少動態效果時採靜態波形。瀏覽器阻擋自動播放時，訪客可按播放開始。網路與音檔錯誤、相機權限拒絕均提供提示。
+角色 ID 保持不變，以沿用既有選擇紀錄。音檔播放時可暫停、繼續、停止、拖曳進度、切換角色與返回掃描；換角後從該站開頭播放。相機畫面不儲存、不上傳；不加入訪客追蹤。
 
-僅以 localStorage 保存角色 ID，不記錄訪客資料。相機畫面只在手機本機解碼，不儲存或上傳。沒有分析追蹤、帳號或後台。
+## 上線驗收
 
-## 驗證
-
-執行 `npm test`：驗證展區網址解析、12 份音檔存在，以及 QR code 產生後能被掃描器還原。
-
-需現場補驗：iPhone／Android 的相機授權、牆面 QR code 距離與反光、耳機輸出、自動播放限制、現場網路。
+部署後請用 iPhone Safari 與 Android Chrome 逐站試聽四種角色，確認現場相機授權、QR code 距離與反光、耳機、網路及瀏覽器播放限制。檔案可解碼不代表內容已完成聽校，校方仍需確認錄音與站名正確。
 
 ## 第三方元件
 
-- jsQR 1.4.0（Apache-2.0）：https://github.com/cozmo/jsQR
-- qrcode-generator 1.4.4（MIT）：https://github.com/kazuhikoarase/qrcode-generator
-
-元件保存在 vendor 內，訪客無需連線至 CDN。
+jsQR 1.4.0（Apache-2.0），qrcode-generator 1.4.4（MIT）。元件及授權位於 vendor/。
