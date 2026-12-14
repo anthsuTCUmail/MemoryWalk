@@ -3,7 +3,7 @@ const app=document.querySelector('#app'),audio=document.querySelector('#audio');
 let role=null,pending=null,stream=null,scanTimer=null,scanEpoch=0,view='',stopped=false,ctx,analyser,source,raf,playEpoch=0;
 try{role=roles.find(r=>r.id===localStorage.getItem('guide-role'))||null;}catch{}
 export function portrait(r){return `<img class="guide-portrait" src="assets/portraits/${r.id}.jpg" alt="${r.name}導覽員" decoding="async">`; }
-const building=`<svg viewBox="0 0 300 170" fill="none" stroke="#7c927a" stroke-width="1.2"><path d="M12 151h275M40 150V73h215v77M29 72h237L148 25zM137 45h23v22h-23zM44 88h208M44 137h208M145 150v-38h20v38M55 150v-38h20v38M215 150v-38h20v38M94 150v-38h20v38M183 150v-38h20v38M68 88v62M126 88v62M179 88v62M237 88v62"/><circle cx="149" cy="55" r="7"/><path d="M16 150v-35m0 15q-23-32 0-46 26 15 0 46M280 150v-35m0 15q-23-32 0-46 26 15 0 46"/></svg>`;
+const building=`<img class="archive-building" src="assets/campus-building.png" alt="" aria-hidden="true">`;
 function stopCamera(){scanEpoch++;clearTimeout(scanTimer);stream?.getTracks().forEach(t=>t.stop());stream=null;}
 function cleanup(){stopCamera();playEpoch++;audio.pause();audio.removeAttribute('src');audio.load();cancelAnimationFrame(raf);}
 function shell(html,name){cleanup();view=name;app.innerHTML=html;window.scrollTo(0,0);}
